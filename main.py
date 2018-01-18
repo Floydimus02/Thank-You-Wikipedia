@@ -3,6 +3,17 @@ import twitter, urllib.request, json, time, sys
 # URLs to use wikipedia's API
 random_url = "https://en.wikipedia.org/w/api.php?action=query&list=random&rnnamespace=0&format=json"
 summary_url = "https://en.wikipedia.org/w/api.php?format=json&action=query&prop=extracts&exintro=&explaintext=&pageids="
+url_url = "https://en.wikipedia.org/w/api.php?action=query&prop=info&inprop=url&format=json&pageids="
+
+# Template for tweet
+tweet_template = '''
+Contribute to the free encyclopedia!
+
+{}
+{}
+
+#ThankYouWikipedia
+'''
 
 # Read the config file
 configfile = open("config", "r")
@@ -54,10 +65,10 @@ def dopost(dummy=False):
     '''
     # Query the wikipedia api to get the id of a random page, and the summary paragraph of that page.
     page_id = json_from_url(random_url)["query"]["random"][0]["id"]
-    summary = json_from_url(summary_url + str(page_id))["query"]["pages"][str(page_id)]["extract"].rstrip()
-
-    url = "en.wikipedia.org/?curid=" + str(page_id)
-    tweet_content = (url + "\n" + summary)[:277] + "..."
+    title = json_from_url(summary_url + str(page_id))["query"]["pages"][str(page_id)]["title"].rstrip()
+    url = json_from_url(url_url + str(page_id))["query"]["pages"][str(page_id)]["fullurl"]
+    
+    tweet_content = tweet_template.format(title, url).rstrip()[:280]
 
     # Send the actual post, if not a dummy run.
     if (not dummy):
@@ -80,7 +91,7 @@ def main():
     '''
     while True:
         # Make a post to twitter
-        dopost()
+        dopost(False)
         # time.sleep uses seconds, so convert minutes to seconds
         time.sleep(POST_DELAY_MINUTES * 60)
 
