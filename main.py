@@ -1,4 +1,4 @@
-import twitter, urllib.request, json, time, sys
+import twitter, urllib.request, json, time, sys, os.path
 from apscheduler.schedulers.blocking import BlockingScheduler
 
 sched = BlockingScheduler()
@@ -42,6 +42,10 @@ except ValueError:
     print("Exiting.")
     sys.exit()
 
+# Make sure used_ids exists and is empty
+f = open("used_ids", "w+")
+f.close()
+    
 # To access twitter
 api = twitter.Api(
     consumer_key        =config[0],

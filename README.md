@@ -10,18 +10,14 @@ This twitter bot, once configured, periodically tweets the link to -- and a summ
 
 ## How to use:
 
-There are two executable files in the directory: `main.py` and `tweet_once.py`.
+You'll need to install two python packages from pip:
 
-### main.py
+```
+pip install python-twitter apscheduler
+```
 
-Running the command `python main.py` will repeatedly tweet random articles. The time delay is defined
-in `config`. When run, it will tweet an article straight away and then wait, as opposed to waiting before
-tweeting the first time.
-
-### tweet_once.py
-
-Running `python tweet_once.py` will tweet a random article _once_ and then exit. This is useful to use
-with a cronjob or something like that.
+Now you satisfy the requirements, you need to set up the API keys, and the time delay. Generate the API keys
+from twitter and put them in their corresponding places in the config. Also, choose a time delay.
 
 ## Credits
 
