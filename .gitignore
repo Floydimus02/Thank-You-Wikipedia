@@ -50,4 +50,3 @@ flycheck_*.el
 __pycache__
 
 # sensitive keys
-config
