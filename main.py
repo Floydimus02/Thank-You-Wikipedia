@@ -1,4 +1,7 @@
 import twitter, urllib.request, json, time, sys
+from apscheduler.schedulers.blocking import BlockingScheduler
+
+sched = BlockingScheduler()
 
 # URLs to use wikipedia's API
 random_url = "https://en.wikipedia.org/w/api.php?action=query&list=random&rnnamespace=0&format=json"
@@ -66,6 +69,7 @@ def use_id(id):
     used_ids.write(str(id) + "\n")
     used_ids.close()
 
+@sched.scheduled_job('interval', minutes=1)
 def dopost(dummy=False):
     '''
     Make the actual post - randomly selects a page using the wikipedia api directly by querying some data,
@@ -117,4 +121,5 @@ def main():
         time.sleep(POST_DELAY_MINUTES * 60)
 
 if __name__ == "__main__":
-    main();
+    #main();
+    sched.start()
