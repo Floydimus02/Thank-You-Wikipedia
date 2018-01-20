@@ -48,3 +48,6 @@ flycheck_*.el
 
 # python module cache
 __pycache__
+
+# sensitive keys
+config

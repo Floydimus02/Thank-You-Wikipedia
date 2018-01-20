@@ -88,8 +88,10 @@ def dopost(dummy=False):
         page_id = json_from_url(random_url)["query"]["random"][0]["id"]
         print("Trying page_id = " + str(page_id))
 
+    # Confirm this id
     use_id(page_id)
-        
+
+    # Get a few variables
     title = json_from_url(summary_url + str(page_id))["query"]["pages"][str(page_id)]["title"].rstrip()
     url = json_from_url(url_url + str(page_id))["query"]["pages"][str(page_id)]["fullurl"]
     
@@ -109,17 +111,6 @@ def dopost(dummy=False):
 
     # Visual confirmation, could replace this with perhaps a write to a log file, if wanted!
     print("Post good")
-
-def main():
-    '''
-    Repeatedly posts things, every POST_DELAY_MINUTES minutes.
-    '''
-    while True:
-        # Make a post to twitter
-        dopost()
-        # time.sleep uses seconds, so convert minutes to seconds
-        time.sleep(POST_DELAY_MINUTES * 60)
-
+    
 if __name__ == "__main__":
-    #main();
     sched.start()
