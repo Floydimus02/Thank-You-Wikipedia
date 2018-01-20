@@ -10,5 +10,5 @@ This twitter bot, once configured, periodically tweets the link to -- and a summ
 
 ## Credits
 
- - Original idea by Floydimus (owner of this repo)
+ - Original idea by Floydimus (owner of this repo. www.prismo.net)
  - Coded by j4cobgarby (https://github.com/j4cobgarby)
