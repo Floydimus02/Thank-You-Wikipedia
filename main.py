@@ -32,7 +32,7 @@ config = [s.split("=")[1].rstrip() for s in config]
 
 # Amount of minutes for which to sleep
 try:
-    POST_DELAY_MINUTES = int(config[4])
+    POST_DELAY_MINUTES = float(config[4])
 except ValueError:
     print("The value of post_delay_in_minutes must be an INTEGER value!")
     print("\t'" + config[4] + "' was supplied.")
@@ -47,10 +47,24 @@ api = twitter.Api(
     access_token_secret =config[3]
 )
 
+# Return a json object from a url. The url must link to a json file.
 def json_from_url(url):
     json_bytes = urllib.request.urlopen(urllib.request.Request(url)).read()
     json_decoded = json_bytes.decode("utf-8")
     return json.loads(json_decoded)
+
+# Checks if a particular id has already been used
+def has_id_been_used(id):
+    used_ids = open("used_ids", "r")
+    lines = used_ids.readlines()
+    used_ids.close()
+    return str(id) in lines
+
+# Confirms usage of an id by writing it to a file
+def use_id(id):
+    used_ids = open("used_ids", "a")
+    used_ids.write(str(id) + "\n")
+    used_ids.close()
 
 def dopost(dummy=False):
     '''
@@ -64,7 +78,14 @@ def dopost(dummy=False):
     Use dummy=True to do everything BUT actually tweeting it, for testing.
     '''
     # Query the wikipedia api to get the id of a random page, and the summary paragraph of that page.
-    page_id = json_from_url(random_url)["query"]["random"][0]["id"]
+    page_id = -1
+    
+    while (page_id < 0 or has_id_been_used(page_id)):
+        page_id = json_from_url(random_url)["query"]["random"][0]["id"]
+        print("Trying page_id = " + str(page_id))
+
+    use_id(page_id)
+        
     title = json_from_url(summary_url + str(page_id))["query"]["pages"][str(page_id)]["title"].rstrip()
     url = json_from_url(url_url + str(page_id))["query"]["pages"][str(page_id)]["fullurl"]
     
@@ -91,7 +112,7 @@ def main():
     '''
     while True:
         # Make a post to twitter
-        dopost(False)
+        dopost()
         # time.sleep uses seconds, so convert minutes to seconds
         time.sleep(POST_DELAY_MINUTES * 60)
 
