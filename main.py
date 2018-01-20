@@ -69,7 +69,7 @@ def use_id(id):
     used_ids.write(str(id) + "\n")
     used_ids.close()
 
-@sched.scheduled_job('interval', minutes=1)
+@sched.scheduled_job('interval', minutes=POST_DELAY_MINUTES)
 def dopost(dummy=False):
     '''
     Make the actual post - randomly selects a page using the wikipedia api directly by querying some data,
