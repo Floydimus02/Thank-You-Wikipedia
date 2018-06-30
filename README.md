@@ -1,4 +1,11 @@
-# Wikipedia bot
+# Table of contents:
+- [Wikipedia bot](#wikipedia-bot)  
+- [Current features](#current-features)  
+- [How to use](#how-to-use)  
+- [Credits](#credits)  
+<a name="headers"/>
+
+## Wikipedia bot:
 One of the largest free information sourcing media for decades, Wikipedia has been a liberal space that is firmly rooted in knowledge for all. Here's a space to celebrate the largest, most accessible encyclopaedia and more importantly, the spirit of spreading and ideas. Follow our Twitter to be updated with interesting Wiki articles as we encourage you to contribute quality content to this free knowledge base.
 
 This Twitter bot created as a tribute to, once configured, periodically tweets the link to -- and a summary of -- random articles from wikipedia.
@@ -21,6 +28,6 @@ Now you satisfy the requirements, you need to set up the API keys, and the time 
 from twitter and put them in their corresponding places in the config. Also, choose a time delay.
 
 
-## Credits
+## Credits:
  - Original idea by Floydimus (owner of this repo. www.prismo.net)
  - Coded by j4cobgarby (https://github.com/j4cobgarby)
