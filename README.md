@@ -29,6 +29,6 @@ from twitter and put them in their corresponding places in the config. Also, cho
 
 
 ## Credits:
-- Original idea by and maintainer of this repository Floydian02
 - Programmed by [j4cobgarby](https://github.com/j4cobgarby)
+- Original idea by and maintainer of this repository Floydian02
 - Project created under the banner of [Prismo laboratory](http://www.prismo.net)
