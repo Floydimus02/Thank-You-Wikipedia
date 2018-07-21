@@ -1,6 +1,7 @@
 # Table of contents:
 - [Wikipedia bot](#wikipedia-bot)  
 - [Current features](#current-features)  
+- [Tweet format](#tweet-format)
 - [How to use](#how-to-use)  
 - [Credits](#credits)  
 <a name="headers"/>
@@ -15,6 +16,18 @@ This Twitter bot created as a tribute to, once configured, periodically tweets t
  - Does as the description says
  - Customisable delay between sending
  - A config file to do so!
+
+
+## Tweet format:
+We follow the below format:
+
+```
+Contribute to the free encyclopedia!
+
+Article name (Wikipedia link)
+
+#ThankYouWikipedia
+```
 
 
 ## How to use:
