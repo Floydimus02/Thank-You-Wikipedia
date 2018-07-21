@@ -30,5 +30,5 @@ from twitter and put them in their corresponding places in the config. Also, cho
 
 ## Credits:
 - Programmed by [j4cobgarby](https://github.com/j4cobgarby)
-- Original idea by and maintainer of this repository Floydian02
+- Original idea by and maintainer of this repository _Floydian
 - Project created under the banner of [Prismo laboratory](http://www.prismo.net)
