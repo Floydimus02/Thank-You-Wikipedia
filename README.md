@@ -1,21 +1,17 @@
 # Table of contents:
-- [Wikipedia bot](#wikipedia-bot)  
-- [Current features](#current-features)  
+- [Thank You Wikipedia](#thank-you-wikipedia)  
 - [Tweet format](#tweet-format)
 - [How to use](#how-to-use)  
 - [Credits](#credits)  
 <a name="headers"/>
 
-## Wikipedia bot:
+## Thank You Wikipedia:
 One of the largest free information sourcing media for decades, Wikipedia has been a liberal space that is firmly rooted in knowledge for all. Here's a space to celebrate the largest, most accessible encyclopaedia and more importantly, the spirit of spreading and ideas. Follow our Twitter to be updated with interesting Wiki articles as we encourage you to contribute quality content to this free knowledge base.
 
 This Twitter bot created as a tribute to, once configured, periodically tweets the link to -- and a summary of -- random articles from wikipedia.
 
+To explore and support, follow us at [@Thank You Wikipedia](https://twitter.com/___Wikipedia)
 
-## Current features:
- - Does as the description says
- - Customisable delay between sending
- - A config file to do so!
 
 
 ## Tweet format:
