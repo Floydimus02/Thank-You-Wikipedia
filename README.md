@@ -12,7 +12,7 @@ Here's a space to celebrate the largest, most accessible encyclopaedia and more 
 
 Follow our Twitter to be updated with interesting Wiki articles as we encourage you to contribute quality content to this free knowledge base.
 
-This Twitter bot created as a tribute to, once configured, periodically tweets the link to -- and a summary of -- random articles from wikipedia.
+This Twitter bot created as a tribute to, once configured, periodically tweets the link to random articles from wikipedia.
 
 To explore and support, follow us at [@ThankYouWiki](https://twitter.com/ThankYouWiki)
 
