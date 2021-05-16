@@ -6,11 +6,15 @@
 <a name="headers"/>
 
 ## Thank You Wikipedia:
-One of the largest free information sourcing media for decades, Wikipedia has been a liberal space that is firmly rooted in knowledge for all. Here's a space to celebrate the largest, most accessible encyclopaedia and more importantly, the spirit of spreading and ideas. Follow our Twitter to be updated with interesting Wiki articles as we encourage you to contribute quality content to this free knowledge base.
+One of the largest free information sourcing media for decades, Wikipedia has been a liberal space that is firmly rooted in knowledge for all.
+
+Here's a space to celebrate the largest, most accessible encyclopaedia and more importantly, the spirit of spreading and ideas.
+
+Follow our Twitter to be updated with interesting Wiki articles as we encourage you to contribute quality content to this free knowledge base.
 
 This Twitter bot created as a tribute to, once configured, periodically tweets the link to -- and a summary of -- random articles from wikipedia.
 
-To explore and support, follow us at [@Thank You Wikipedia](https://twitter.com/___Wikipedia)
+To explore and support, follow us at [@Thank You Wikipedia](https://twitter.com/ThankYouWiki)
 
 
 
@@ -18,8 +22,6 @@ To explore and support, follow us at [@Thank You Wikipedia](https://twitter.com/
 We follow the below format:
 
 ```
-Contribute to the free encyclopedia!
-
 Article name (Wikipedia link)
 
 #ThankYouWikipedia
@@ -39,5 +41,4 @@ from twitter and put them in their corresponding places in the config. Also, cho
 
 ## Credits:
 - Programmed by [j4cobgarby](https://github.com/j4cobgarby)
-- Original idea by and maintainer of this repository [Floydimus](https://www.prismo.net/)
-- Project created under the banner of [Prismo laboratory](http://www.prismo.net)
+- Original idea by and maintainer of this repository [Floydimus](https://www.floydimus.prismo.net/)
