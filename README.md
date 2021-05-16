@@ -41,4 +41,5 @@ from twitter and put them in their corresponding places in the config. Also, cho
 
 ## Credits:
 - Programmed by [j4cobgarby](https://github.com/j4cobgarby)
+- ReConfigured by [TheAbbie](https://theabbie.github.io/)
 - Original idea by and maintainer of this repository [Floydimus](https://www.floydimus.prismo.net/)
