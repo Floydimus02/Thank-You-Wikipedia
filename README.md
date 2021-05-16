@@ -14,7 +14,7 @@ Follow our Twitter to be updated with interesting Wiki articles as we encourage 
 
 This Twitter bot created as a tribute to, once configured, periodically tweets the link to -- and a summary of -- random articles from wikipedia.
 
-To explore and support, follow us at [@Thank You Wikipedia](https://twitter.com/ThankYouWiki)
+To explore and support, follow us at [@ThankYouWiki](https://twitter.com/ThankYouWiki)
 
 
 
