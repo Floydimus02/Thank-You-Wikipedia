@@ -10,10 +10,7 @@ url_url = "https://en.wikipedia.org/w/api.php?action=query&prop=info&inprop=url&
 
 # Template for tweet
 tweet_template = '''
-Contribute to the free encyclopedia!
-
-{}
-{}
+{} ({})
 
 #ThankYouWikipedia
 '''
@@ -62,10 +59,7 @@ def json_from_url(url):
 
 # Checks if a particular id has already been used
 def has_id_been_used(id):
-    used_ids = open("used_ids", "r")
-    lines = used_ids.readlines()
-    used_ids.close()
-    return str(id) in lines
+    return json_from_url(str(config[5])+"?key="+str(id))["exists"]
 
 # Confirms usage of an id by writing it to a file
 def use_id(id):
