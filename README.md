@@ -1,11 +1,11 @@
 # Table of contents:
-- [Thank You Wikipedia](#thank-you-wikipedia)  
+- [#ThankYouWikipedia](#thankyouwikipedia)  
 - [Tweet format](#tweet-format)
 - [How to use](#how-to-use)  
-- [Credits](#credits)  
+- [Co-founders](#co-founders)  
 <a name="headers"/>
 
-## Thank You Wikipedia:
+## #ThankYouWikipedia:
 One of the largest free information sourcing media for decades, Wikipedia has been a liberal space that is firmly rooted in knowledge for all.
 
 Here's a space to celebrate the largest, most accessible encyclopaedia and more importantly, the spirit of spreading and ideas.
@@ -39,7 +39,7 @@ Now you satisfy the requirements, you need to set up the API keys, and the time 
 from twitter and put them in their corresponding places in the config. Also, choose a time delay.
 
 
-## Credits:
-- Programmed by [j4cobgarby](https://github.com/j4cobgarby)
-- ReConfigured by [TheAbbie](https://theabbie.github.io/)
+## Co-founders:
+- Programmed by [Jacob Garby](https://github.com/j4cobgarby) 🇬🇧
+- Re-configured by [TheAbbie](https://theabbie.github.io/) 🇮🇳
 - Original idea by and maintainer of this repository [Floydimus](https://www.floydimus.prismo.net/)
