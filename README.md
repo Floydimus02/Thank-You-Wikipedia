@@ -42,4 +42,4 @@ from twitter and put them in their corresponding places in the config. Also, cho
 ## Co-founders:
 - Programmed by [Jacob Garby](https://github.com/j4cobgarby) 🇬🇧
 - Re-configured by [TheAbbie](https://theabbie.github.io/) 🇮🇳
-- Original idea by and maintainer of this repository [Floydimus](https://www.floydimus.prismo.net/)
+- Original idea by and maintainer of this repository [Floydimus](https://www.prismo.net/)
