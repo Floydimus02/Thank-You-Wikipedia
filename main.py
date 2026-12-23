@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2018 to 2026 Jacob Garby, TheAbbie and Floydimus. Credit term: see NOTICE.md
+
 import twitter, urllib.request, json, time, sys, os.path
 from apscheduler.schedulers.blocking import BlockingScheduler
 
