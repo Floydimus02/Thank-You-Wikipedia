@@ -1,29 +1,36 @@
-# Table of contents:
-- [#ThankYouWikipedia](#thankyouwikipedia)  
-- [Tweet format](#tweet-format)
-- [How to use](#how-to-use)  
-- [Credits](#credits)
-- [Licence](#licence)
+# #ThankYouWikipedia
 
-**This project is discontinued.** The code stays here for anyone who wants to use it.
+A bot that tweeted a random Wikipedia article, as a thank you to the people who write it.
 
-<a name="headers"/>
+<p>
+  <a href="https://github.com/Floydimus02/Thank-You-Wikipedia/stargazers"><img src="https://img.shields.io/github/stars/Floydimus02/Thank-You-Wikipedia?style=social" alt="GitHub stars"></a>
+  <a href="https://github.com/Floydimus02/Thank-You-Wikipedia/forks"><img src="https://img.shields.io/github/forks/Floydimus02/Thank-You-Wikipedia?style=social" alt="GitHub forks"></a>
+</p>
 
-## #ThankYouWikipedia:
-One of the largest free information sourcing media for decades, Wikipedia has been a liberal space that is firmly rooted in knowledge for all.
+<p>
+  <a href="https://github.com/Floydimus02/Thank-You-Wikipedia#status"><img src="https://img.shields.io/badge/Status-Discontinued-BDB2FF" alt="Status: Discontinued"></a>
+  <a href="https://github.com/Floydimus02/Thank-You-Wikipedia#get-started"><img src="https://img.shields.io/badge/Runs%20on-Python-FFC6FF" alt="Runs on Python"></a>
+  <a href="https://www.gnu.org/licenses/agpl-3.0.html"><img src="https://img.shields.io/badge/Licence-AGPL--3.0-9BF6FF" alt="Licence: AGPL-3.0"></a>
+  <a href="https://github.com/Floydimus02/Thank-You-Wikipedia"><img src="https://img.shields.io/badge/Free-Open%20source-CAFFBF" alt="Free and open source"></a>
+</p>
 
-Here's a space to celebrate the largest, most accessible encyclopaedia and more importantly, the spirit of spreading and ideas.
+## When did you last read something you weren't looking for?
 
-Follow our Twitter to be updated with interesting Wiki articles as we encourage you to contribute quality content to this free knowledge base.
+You open Wikipedia for one date. Twenty minutes later you're reading about something you'd never have thought to search for.
 
-This Twitter bot created as a tribute to, once configured, periodically tweets the link to random articles from wikipedia.
+That only happens because strangers wrote it down, checked it, and gave it away. It's one of the largest free sources of knowledge there is, and it belongs to everyone.
 
-To explore and support, follow us at [@ThankYouWiki](https://twitter.com/ThankYouWiki)
+Most of us have never said thank you.
 
+## I'm #ThankYouWikipedia.
 
+I pick one article at random and tweet its name and link. Then I wait, and do it again.
 
-## Tweet format:
-We follow the below format:
+No theme and no ranking. Any article can come up.
+
+I was made to celebrate the encyclopaedia, and to nudge you into [adding to it](https://en.wikipedia.org/wiki/Help:Editing).
+
+## What a tweet looks like
 
 ```
 Article name (Wikipedia link)
@@ -31,16 +38,101 @@ Article name (Wikipedia link)
 #ThankYouWikipedia
 ```
 
+I posted as [@ThankYouWiki](https://twitter.com/ThankYouWiki).
 
-## How to use:
-You'll need to install two python packages from pip:
+## Everything I do
+
+| Step | What happens |
+|---|---|
+| Pick | I ask Wikipedia for a random article |
+| Check | I ask your ID checker whether that article has come up before. If it has, I pick again |
+| Note | I write the article's ID to `used_ids`. The file is cleared each time I start |
+| Write | I put the title and link into the format above, cut to 280 characters |
+| Post | I tweet it |
+| Wait | I sleep for the minutes you set, then start again |
+
+## Status
+
+**Discontinued.** My code was last changed in 2021. It stays here for anyone who wants to use it.
+
+X, formerly Twitter, has since changed how bots post:
+
+- **It costs money.** New developers pay per post, and more for a post with a link. See [X's pricing](https://docs.x.com/x-api/getting-started/pricing).
+- **The address has moved.** I post through the old v1.1 address. X has replaced it with [v2](https://docs.x.com/x-api/posts/manage-tweets/migrate/overview), so expect to swap `api.PostUpdate` in `main.py` for a v2 call.
+
+## Get started
+
+You need Python, an X developer account and an ID checker (step 3).
+
+**What's inside**
 
 ```
+Thank-You-Wikipedia/
+├── main.py         The whole bot
+├── Pipfile         The packages it needs
+├── Pipfile.lock
+├── Procfile        Starts the bot on hosts such as Heroku
+├── used_ids        Articles picked since the last start
+├── LICENSES/       The earlier licence
+├── NOTICE.md       Who made it, how to credit it and what is covered
+└── LICENSE
+```
+
+**1. Download it and install two packages**
+
+```
+git clone https://github.com/Floydimus02/Thank-You-Wikipedia.git
+cd Thank-You-Wikipedia
 pip install python-twitter apscheduler
 ```
 
-Now you satisfy the requirements, you need to set up the API keys, and the time delay. Generate the API keys
-from twitter and put them in their corresponding places in the config. Also, choose a time delay.
+**2. Get your keys**
+
+Create an app in the [X developer console](https://console.x.com) and copy its four keys.
+
+**3. Set up an ID checker**
+
+This is a small web address of your own that remembers which articles have come up. I call it as `your-address?key=12345`, and it should answer:
+
+```
+{"exists": false}
+```
+
+or `true` if that ID has come up before. To run me without one, make `has_id_been_used` in `main.py` return `False`. Articles can then repeat.
+
+**4. Create the config**
+
+Make a file called `config`, with no extension, beside `main.py`:
+
+```
+consumer_key=
+consumer_secret=
+access_token_key=
+access_token_secret=
+post_delay_in_minutes=120
+id_checker_url=
+```
+
+I read the lines by position, so keep this order. Each line needs exactly one `=`, with no blank lines.
+
+**5. Start me**
+
+```
+python main.py
+```
+
+The first tweet goes out after one full wait.
+
+## Make it yours
+
+| To | Change |
+|---|---|
+| Post more or less often | `post_delay_in_minutes` in `config` |
+| Test without tweeting | `dummy=False` to `dummy=True` in `dopost`. I print the tweet instead |
+| Reword the tweet | `tweet_template` in `main.py` |
+| Use another language | `en.wikipedia.org` in the three addresses near the top of `main.py` |
+
+Keep `config` to yourself. It holds your keys, and Git is set to ignore it.
 
 ## Credits
 
