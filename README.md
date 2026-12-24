@@ -142,7 +142,7 @@ Keep `config` to yourself. It holds your keys, and Git is set to ignore it.
 |---|---|---|
 | [Jacob Garby](https://github.com/j4cobgarby) | Programming | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
 | [TheAbbie](https://theabbie.github.io/) | Re-configured the bot in 2021 | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
-| [Floydimus](https://www.prismo.net/) | Original idea and maintenance | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
+| [Floydimus](https://butwhy.wtf/) | Original idea and maintenance | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
 
 ### Built with
 
@@ -162,14 +162,14 @@ Keep `config` to yourself. It holds your keys, and Git is set to ignore it.
 
 [![Licence: AGPL-3.0](https://img.shields.io/badge/Licence-AGPL--3.0-9BF6FF)](https://www.gnu.org/licenses/agpl-3.0.html)
 
-Copyright (C) 2018 to 2026 [Jacob Garby](https://github.com/j4cobgarby), [TheAbbie](https://theabbie.github.io/) and [Floydimus](https://www.prismo.net/).
+Copyright (C) 2018 to 2026 [Jacob Garby](https://github.com/j4cobgarby), [TheAbbie](https://theabbie.github.io/) and [Floydimus](https://butwhy.wtf/).
 
 **You can** use, study, change, share and sell Thank You Wikipedia.
 
 **You must**, if you share it or host a modified version for others:
 
 - offer the full source under the same licence
-- keep the credit to Jacob Garby, TheAbbie and Floydimus in the code
+- keep the credit to Jacob Garby, TheAbbie and [Floydimus](https://butwhy.wtf/) in the code
 - say what you changed
 
 **Third-party parts** keep their own licences, listed under [Credits](#credits).

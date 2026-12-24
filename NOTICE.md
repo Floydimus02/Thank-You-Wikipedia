@@ -4,13 +4,13 @@ The full licence is in [LICENSE](LICENSE). This file says who made Thank You Wik
 
 ## 1. Owners
 
-Copyright (C) 2018 to 2026 [Jacob Garby](https://github.com/j4cobgarby), [TheAbbie](https://theabbie.github.io/) and [Floydimus](https://www.prismo.net/)
+Copyright (C) 2018 to 2026 [Jacob Garby](https://github.com/j4cobgarby), [TheAbbie](https://theabbie.github.io/) and [Floydimus](https://butwhy.wtf/)
 
 | Who | What they did | Licence of their work |
 |---|---|---|
 | [Jacob Garby](https://github.com/j4cobgarby) | Programming | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
 | [TheAbbie](https://theabbie.github.io/) | Re-configured the bot in 2021 | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
-| [Floydimus](https://www.prismo.net/) | Original idea and maintenance | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
+| [Floydimus](https://butwhy.wtf/) | Original idea and maintenance | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
 
 ## 2. Credit
 
@@ -18,9 +18,9 @@ This is an additional term under section 7(b) of the GNU Affero General Public L
 
 If you share Thank You Wikipedia, or a version based on it, you must keep this credit in the source code:
 
-> Based on Thank You Wikipedia by Jacob Garby, TheAbbie and Floydimus
+> Based on Thank You Wikipedia by Jacob Garby, TheAbbie and [Floydimus](https://butwhy.wtf/)
 > https://github.com/Floydimus02/Thank-You-Wikipedia
-> https://www.prismo.net/
+> https://butwhy.wtf/
 
 An unmodified copy may keep the credit it came with instead.
 
